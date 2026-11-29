@@ -256,14 +256,6 @@
     "seasonSource": "github",
     "seasonDays": [
       {
-        "date": "2025-11-28",
-        "count": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0
-      },
-      {
         "date": "2025-11-30",
         "count": 0
       },
@@ -1717,7 +1709,11 @@
       },
       {
         "date": "2026-11-28",
-        "count": 4
+        "count": 14
+      },
+      {
+        "date": "2026-11-29",
+        "count": 0
       }
     ],
     "egoWeapon": "Metavision Spatial Awareness × Direct Volley Execution",
@@ -1725,7 +1721,7 @@
     "currentBid": "¥300,000,000",
     "seasonSync": {
       "username": "bachkhmt",
-      "at": "2026-11-28T07:52:35.322Z",
+      "at": "2026-11-29T07:30:51.761Z",
       "method": "github-graphql"
     }
   }
