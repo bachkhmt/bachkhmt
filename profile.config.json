@@ -163,7 +163,7 @@
       "assists": 25,
       "mvpVotes": 42,
       "matches": 14,
-      "winStreak": 6,
+      "winStreak": 7,
       "goalThreshold": 100
     },
     "statSources": {
@@ -1405,11 +1405,11 @@
       },
       {
         "date": "2026-10-04",
-        "count": 60
+        "count": 71
       },
       {
         "date": "2026-10-05",
-        "count": 40
+        "count": 41
       },
       {
         "date": "2026-10-06",
@@ -1417,7 +1417,7 @@
       },
       {
         "date": "2026-10-07",
-        "count": 54
+        "count": 55
       },
       {
         "date": "2026-10-08",
@@ -1685,7 +1685,7 @@
       },
       {
         "date": "2026-12-13",
-        "count": 5
+        "count": 6
       },
       {
         "date": "2026-12-14",
@@ -1693,7 +1693,7 @@
       },
       {
         "date": "2026-12-15",
-        "count": 1
+        "count": 2
       },
       {
         "date": "2026-12-16",
@@ -1709,11 +1709,15 @@
       },
       {
         "date": "2026-12-19",
-        "count": 20
+        "count": 21
       },
       {
         "date": "2026-12-20",
-        "count": 3
+        "count": 49
+      },
+      {
+        "date": "2026-12-21",
+        "count": 2
       }
     ],
     "egoWeapon": "Metavision Spatial Awareness × Direct Volley Execution",
@@ -1721,7 +1725,7 @@
     "currentBid": "¥300,000,000",
     "seasonSync": {
       "username": "bachkhmt",
-      "at": "2026-12-20T05:05:46.234Z",
+      "at": "2026-12-21T05:43:56.398Z",
       "method": "github-graphql"
     }
   }
