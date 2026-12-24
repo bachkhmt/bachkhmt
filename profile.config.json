@@ -163,7 +163,7 @@
       "assists": 25,
       "mvpVotes": 42,
       "matches": 14,
-      "winStreak": 9,
+      "winStreak": 10,
       "goalThreshold": 100
     },
     "statSources": {
@@ -255,10 +255,6 @@
     },
     "seasonSource": "github",
     "seasonDays": [
-      {
-        "date": "2025-12-23",
-        "count": 0
-      },
       {
         "date": "2025-12-24",
         "count": 0
@@ -1717,7 +1713,11 @@
       },
       {
         "date": "2026-12-23",
-        "count": 19
+        "count": 67
+      },
+      {
+        "date": "2026-12-24",
+        "count": 8
       }
     ],
     "egoWeapon": "Metavision Spatial Awareness × Direct Volley Execution",
@@ -1725,7 +1725,7 @@
     "currentBid": "¥300,000,000",
     "seasonSync": {
       "username": "bachkhmt",
-      "at": "2026-12-23T06:04:26.386Z",
+      "at": "2026-12-24T06:09:52.531Z",
       "method": "github-graphql"
     }
   }
